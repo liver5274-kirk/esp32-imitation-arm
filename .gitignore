@@ -1,0 +1,8 @@
+# Build artifacts
+build/
+.pio/
+*.bin
+*.elf
+datasets/
+__pycache__/
+.DS_Store
